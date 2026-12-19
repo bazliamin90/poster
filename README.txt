@@ -1,4 +1,4 @@
-Bazli Poster Studio v1.2 — installable app (PWA)
+Bazli Poster Studio v1.2.2 — installable app (PWA)
 
 1. Upload everything in this folder (index.html, manifest.webmanifest, sw.js and the icons folder)
    to any static website host that uses https, for example GitHub Pages, Netlify or Cloudflare Pages.

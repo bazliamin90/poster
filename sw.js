@@ -1,5 +1,5 @@
 /* Bazli Poster Studio — offline support. Bump VERSION with every release so phones pick up the new files. */
-const VERSION = "1.2.3";
+const VERSION = "1.2.4";
 const CORE = "bazli-core-" + VERSION, FONTS = "bazli-fonts";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png"];
 

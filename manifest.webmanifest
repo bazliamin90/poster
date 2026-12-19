@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Bazli Poster Studio",
+  "short_name": "Bazli Poster",
+  "description": "Make branded posters, status cards, carousels and short videos for ayah, hadith, quotes and tazkirah.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EFEDE4",
+  "theme_color": "#2C5240",
+  "lang": "ms",
+  "categories": ["productivity", "photo", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

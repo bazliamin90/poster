@@ -1,4 +1,4 @@
-Bazli Poster Studio v1.1 — installable app (PWA)
+Bazli Poster Studio v1.2 — installable app (PWA)
 
 1. Upload everything in this folder (index.html, manifest.webmanifest, sw.js and the icons folder)
    to any static website host that uses https, for example GitHub Pages, Netlify or Cloudflare Pages.
@@ -8,5 +8,5 @@ Bazli Poster Studio v1.1 — installable app (PWA)
    - iPhone (Safari): Share > Add to Home Screen.
 3. After the first visit the app also opens offline.
 
-Updating later: replace index.html with the new version and change VERSION in sw.js (e.g. "1.2"),
+Updating later: replace index.html, set the same new number in version.json and in VERSION in sw.js (e.g. "1.3"),
 so installed phones pick up the new files.
